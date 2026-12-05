@@ -49,6 +49,30 @@ See full version history on
 
 To browse the API documentation, click [here](https://nicks.guru/commons/commons-integration-test-starter/apidocs).
 
+### Usage Examples
+
+Copy-paste-ready boilerplate for the classes of this module, one page per class (docs mirror the package structure).
+
+#### `guru.nicks.commons.test`
+
+| Class | Purpose |
+|---|---|
+| [KafkaContainerRunner](docs/guru/nicks/commons/test/KafkaContainerRunner.md) | JVM-singleton Kafka TestContainer wired as the Spring Cloud Stream binder endpoint |
+| [MongoContainerRunner](docs/guru/nicks/commons/test/MongoContainerRunner.md) | Mongo replica-set TestContainer; sets `spring.mongodb.uri` and index-creation properties |
+| [MySqlContainerRunner](docs/guru/nicks/commons/test/MySqlContainerRunner.md) | MySQL TestContainer; sets `spring.datasource.*` from container-generated credentials |
+| [NestedBuilder](docs/guru/nicks/commons/test/NestedBuilder.md) | Package-private base for chained (`and()`) nested builders, as used by `WireMockCommand` |
+| [PostgreSqlContainerRunner](docs/guru/nicks/commons/test/PostgreSqlContainerRunner.md) | TimescaleDB-HA PostgreSQL TestContainer; sets `spring.datasource.*` |
+| [RedisContainerRunner](docs/guru/nicks/commons/test/RedisContainerRunner.md) | Redis TestContainer; sets `spring.redis.*` (host, port, scheme, pool, empty password) |
+| [TimescaleDbContainerProvider](docs/guru/nicks/commons/test/TimescaleDbContainerProvider.md) | Testcontainers provider for the `timescale/timescaledb-ha` image (plain `postgres` substitute) |
+| [WireMockCommand](docs/guru/nicks/commons/test/WireMockCommand.md) | Fluent builder that creates WireMock stubs: HTTP method + URL to status/headers/body |
+| [WireMockConfig](docs/guru/nicks/commons/test/WireMockConfig.md) | Rewrites discovery-URL properties to the running WireMock's `http://localhost:<port>` |
+
+#### `guru.nicks.commons.test.config`
+
+| Class | Purpose |
+|---|---|
+| [CommonsTestAutoConfiguration](docs/guru/nicks/commons/test/config/CommonsTestAutoConfiguration.md) | Auto-config registering container runner beans (Mongo, MySQL, PostgreSQL/TimescaleDB, Redis), all `@ConditionalOnMissingBean` |
+
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
